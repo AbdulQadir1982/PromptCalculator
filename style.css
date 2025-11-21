@@ -7,6 +7,7 @@
 }
 a{
     text-decoration: none;
+    color: #fff;
 }
 .header{
     display: flex;
@@ -29,41 +30,27 @@ a{
     align-items: center;
     border-radius: 10px;
     cursor: pointer;
+    background-color: brown;
+    margin: 20px;
 }
 .increment-btn:hover{
     background-color: orangered;
-    color: #fff;
     transition: 0.5s;
     transform: translateY(+10px);
 }
 .decrement-btn:hover{
     background-color: greenyellow;
-    color: #fff;
     transition: 0.5s;
     transform: translateY(-10px);
 }
 .multiply-btn:hover{
     background-color: cadetblue;
-    color: #fff;
     transition: 0.5s;
     transform: translateY(+10px);
 }
 .remainder-btn:hover{
     background-color: blueviolet;
-    color: #fff;
     transition: 0.5s;
     transform: translateY(-10px);
 }
-/* ///button color */
-.increment-btn{
-    color: orangered;
-}
-.decrement-btn{
-    color: greenyellow;
-}
-.multiply-btn{
-    color: cadetblue;
-}
-.remainder-btn{
-    color: blueviolet;
-}
+
